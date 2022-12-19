@@ -1,3 +1,6 @@
+## Requirements
+You will need [Python](https://www.python.org/) to run these scripts.
+
 ## Explanation
 ozfortress runs a Nomination process in which teams nominate their own players for specific awards, and from that use the `6s-nominations.py` or `hl-nominations.py` to collate the nominations into a text file. Non-standard characters no longer need to be filtered out manually, as the script does that by itself (thanks @refoow).
 
