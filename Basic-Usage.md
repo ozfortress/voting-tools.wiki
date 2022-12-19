@@ -1,0 +1,1 @@
+Inputted data needs to be in the following format, spaced, and in a text file that the script can run.
