@@ -7,7 +7,7 @@ After the nominations are collated into a votes list, ozfortress distributes thi
 Inputted data needs to be in the following format, spaced, and in a text file that the script can run.
 
 ### Nominations
-<details><summary>##### Sixes</summary>
+<details><summary>Sixes</summary>
 ```
 Team Name:
 Division (Premier/High/Intermediate/Main/Open):
@@ -22,7 +22,7 @@ Most Improved Player:
 ```
 </details>
 
-<details><summary>##### Highlander</summary>
+<details><summary>Highlander</summary>
 ```
 Team Name:
 Division (Premier/Intermediate/Main/Open):
@@ -40,7 +40,7 @@ Most Improved Player:
 </details>
 
 ### Voting
-<details><summary>##### Sixes</summary>
+<details><summary>Sixes</summary>
 ```
 Your team name:
 Your team division: 
@@ -61,7 +61,7 @@ Best Caster:
 ```
 </details>
 
-<details><summary>##### Highlander</summary>
+<details><summary>Highlander</summary>
 ```
 Your team name:
 Your team division: 
