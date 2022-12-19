@@ -8,6 +8,7 @@ Inputted data needs to be in the following format, spaced, and in a text file th
 
 ### Nominations
 <details><summary>Sixes</summary>
+
 ```
 Team Name:
 Division (Premier/High/Intermediate/Main/Open):
@@ -20,9 +21,11 @@ Best Demoman:
 Best Utility:
 Most Improved Player:
 ```
+
 </details>
 
 <details><summary>Highlander</summary>
+
 ```
 Team Name:
 Division (Premier/Intermediate/Main/Open):
@@ -37,10 +40,12 @@ Best Sniper:
 Best Spy:
 Most Improved Player:
 ```
+
 </details>
 
 ### Voting
 <details><summary>Sixes</summary>
+
 ```
 Your team name:
 Your team division: 
@@ -59,9 +64,11 @@ Most Valuable Player:
 Best Dressed Team:
 Best Caster:
 ```
+
 </details>
 
 <details><summary>Highlander</summary>
+
 ```
 Your team name:
 Your team division: 
@@ -82,6 +89,7 @@ Most Valuable Player:
 Best Dressed Team:
 Best Caster:
 ```
+
 </details>
 
 ## Script Usage
