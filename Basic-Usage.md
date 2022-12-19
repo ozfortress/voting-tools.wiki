@@ -7,7 +7,7 @@ After the nominations are collated into a votes list, ozfortress distributes thi
 Inputted data needs to be in the following format, spaced, and in a text file that the script can run.
 
 ### Nominations
-##### Sixes
+<details><summary>##### Sixes</summary>
 ```
 Team Name:
 Division (Premier/High/Intermediate/Main/Open):
@@ -20,8 +20,9 @@ Best Demoman:
 Best Utility:
 Most Improved Player:
 ```
+</details>
 
-##### Highlander
+<details><summary>##### Highlander</summary>
 ```
 Team Name:
 Division (Premier/Intermediate/Main/Open):
@@ -36,9 +37,10 @@ Best Sniper:
 Best Spy:
 Most Improved Player:
 ```
+</details>
 
 ### Voting
-##### Sixes
+<details><summary>##### Sixes</summary>
 ```
 Your team name:
 Your team division: 
@@ -57,8 +59,9 @@ Most Valuable Player:
 Best Dressed Team:
 Best Caster:
 ```
+</details>
 
-##### Highlander
+<details><summary>##### Highlander</summary>
 ```
 Your team name:
 Your team division: 
@@ -79,6 +82,7 @@ Most Valuable Player:
 Best Dressed Team:
 Best Caster:
 ```
+</details>
 
 ## Script Usage
 Once a "dump" is made in a text file, you will need to run one of the following lines depending on which stage in the nominations & voting process you are at:
